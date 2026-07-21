@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="windowTitle">
+   <string>Bank Management System</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QPushButton" name="createButton">
+    <property name="geometry"><rect><x>40</x><y>30</y><width>200</width><height>40</height></rect></property>
+    <property name="text"><string>Create Account</string></property>
+   </widget>
+   <widget class="QPushButton" name="depositButton">
+    <property name="geometry"><rect><x>40</x><y>80</y><width>200</width><height>40</height></rect></property>
+    <property name="text"><string>Deposit Money</string></property>
+   </widget>
+   <widget class="QPushButton" name="withdrawButton">
+    <property name="geometry"><rect><x>40</x><y>130</y><width>200</width><height>40</height></rect></property>
+    <property name="text"><string>Withdraw Money</string></property>
+   </widget>
+   <widget class="QPushButton" name="detailsButton">
+    <property name="geometry"><rect><x>40</x><y>180</y><width>200</width><height>40</height></rect></property>
+    <property name="text"><string>View Details</string></property>
+   </widget>
+   <widget class="QPushButton" name="updateButton">
+    <property name="geometry"><rect><x>40</x><y>230</y><width>200</width><height>40</height></rect></property>
+    <property name="text"><string>Update Details</string></property>
+   </widget>
+   <widget class="QPushButton" name="deleteButton">
+    <property name="geometry"><rect><x>40</x><y>280</y><width>200</width><height>40</height></rect></property>
+    <property name="text"><string>Delete Account</string></property>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
